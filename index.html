@@ -89,11 +89,11 @@
         </span>
         <span class="text-slate-600 text-xs hidden sm:inline">→</span>
         <span id="nav-ch-3" class="px-2.5 py-1 rounded-lg text-xs font-semibold border transition-all duration-200 bg-slate-800/70 text-slate-400 border-slate-700">
-          Chapter 3: The Mastermind
+          Chapter 3: The Confrontation
         </span>
         <span class="text-slate-600 text-xs hidden sm:inline">→</span>
         <span id="nav-ch-4" class="px-2.5 py-1 rounded-lg text-xs font-semibold border transition-all duration-200 bg-slate-800/70 text-slate-400 border-slate-700">
-          Chapter 4: The Unbreakable Code
+          Chapter 4: Fixing Past Mistakes
         </span>
       </nav>
 
@@ -122,7 +122,7 @@
         CCST 9077
       </p>
       <div class="bg-slate-950/70 border border-slate-800/90 rounded-xl p-4 mb-8 text-sm text-slate-300 leading-relaxed">
-        A top-secret blueprint has been stolen from the central safe at HKU Labs without tripping any mechanical alarm. Step into the role of detective, examine the quantum evidence, and uncover the truth.
+        A top-secret blueprint has been stolen from the central safe at HKU Labs without tripping any mechanical alarm. You will take the role of a detective, examining the quantum evidence and ultimately uncovering the truth.
       </div>
       <button
         type="button"
@@ -600,7 +600,7 @@
           <div class="rounded-xl border border-emerald-500/40 bg-emerald-950/30 p-4 text-sm leading-relaxed animate-fade-in">
             <p class="font-bold text-emerald-400 mb-1">Correct!</p>
             <p class="text-slate-200">
-              With the classical limit broken, Victor’s defense no longer works and <span class="q-term">Local Realism</span> is rejected! Proceed to Chapter 3 to assemble the full picture.
+              With the classical limit broken, Victor’s defense no longer works and <span class="q-term">Local Realism</span> is rejected! Proceed to Chapter 3 to confront Victor.
             </p>
           </div>
         `;
@@ -682,7 +682,7 @@
         ]);
         state.ch3.confrontationFeedback = `
           <div class="rounded-xl border border-emerald-500/40 bg-emerald-950/30 p-4 text-sm leading-relaxed mt-4 animate-fade-in">
-            <p class="font-bold text-emerald-400 mb-1">Victor Cornered!</p>
+            <p class="font-bold text-emerald-400 mb-1">Victor Confesses!</p>
             <p class="text-slate-200">
               Facing irrefutable quantum evidence, Victor has no alibi left. Proceed to Chapter 4 to secure HKU Labs and inspect Victor’s drive.
             </p>
@@ -695,7 +695,7 @@
           <div class="rounded-xl border border-rose-500/40 bg-rose-950/30 p-4 text-sm leading-relaxed mt-4 animate-fade-in">
             <p class="font-bold text-rose-400 mb-1">Incorrect Deduction!</p>
             <p class="text-slate-200">
-              Remember: CHSH tests fresh <span class="q-term">entangled</span> pairs to rule out <span class="q-term">Local Realism</span>—it does not mean yesterday's vault photon was cloned! Select the accurate explanation to confront Victor.
+              CHSH tests fresh <span class="q-term">entangled</span> pairs to rule out <span class="q-term">Local Realism</span>—it does not mean yesterday's vault photon was cloned! Choose the correct explanation to confront Victor.
             </p>
           </div>
         `;
@@ -1049,7 +1049,7 @@
                 You realize readings from measuring photons cannot prove whether there was a <span class="q-term">superposition</span> or a pre-set state, so you leave the main control room and look for new evidence. You decide to enter the Entanglement Lab at HKU Labs and see a source generating <span class="q-term">entangled</span> pairs of photons (in a <span class="q-term">Bell State</span>). One photon from a pair is sent to Station A and the other one is sent to Station B.
               </p>
               <p>
-                You hear some footsteps behind you. It’s Victor again with his unsatisfied face: “Even if the paired photons have the same state, each photon can still carry pre-defined states before emission.”
+                You hear some footsteps behind you. It’s Victor again and he was clearly unhappy: “Even if the paired photons have the same state, each photon can still carry pre-defined states before emission.”
               </p>
               <p class="font-semibold text-white">
                 Now test Victor’s claim.
@@ -1239,7 +1239,7 @@
                     : 'bg-slate-800/60 text-slate-500 border border-slate-800 cursor-not-allowed'
                 }"
               >
-                Head to Chapter 3: The Mastermind →
+                Head to Chapter 3: The Confrontation →
               </button>
             </div>
           </div>
@@ -1247,7 +1247,7 @@
         return;
       }
 
-      // ---------- CHAPTER 3: THE MASTERMIND ----------
+      // ---------- CHAPTER 3: The Confrontation ----------
       if (state.chapter === 3) {
         const c3 = state.ch3;
         const bothClaimsSolved = c3.claimACorrect && c3.claimBCorrect;
@@ -1257,7 +1257,7 @@
             <!-- Chapter Title Header -->
             <div class="border-b border-slate-800 pb-4">
               <span class="text-xs font-mono-code uppercase tracking-wider text-sky-400">Chapter 3 of 4</span>
-              <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Chapter 3: The Mastermind</h2>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Chapter 3: The Confrontation</h2>
             </div>
 
             <!-- Story Narrative -->
@@ -1376,7 +1376,7 @@
                       onclick="goToChapter4()"
                       class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-all duration-200 cursor-pointer"
                     >
-                      Head to Chapter 4: The Unbreakable Code →
+                      Head to Chapter 4: Fixing Past Mistakes →
                     </button>
                   </div>
                 ` : ''}
@@ -1387,7 +1387,7 @@
         return;
       }
 
-      // ---------- CHAPTER 4: THE UNBREAKABLE CODE ----------
+      // ---------- CHAPTER 4: Fixing Past Mistakes ----------
       if (state.chapter === 4) {
         const c4 = state.ch4;
         const allSixBasesChosen = c4.FungBases.every(b => b === '0' || b === '45');
@@ -1524,7 +1524,7 @@
             <!-- Chapter Title Header -->
             <div class="border-b border-slate-800 pb-4">
               <span class="text-xs font-mono-code uppercase tracking-wider text-sky-400">Chapter 4 of 4</span>
-              <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Chapter 4: The Unbreakable Code</h2>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Chapter 4: Fixing Past Mistakes</h2>
             </div>
 
             <!-- Story Narrative & E91 Note -->
